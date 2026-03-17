@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-terre-cuite: #C35A28;
+  --color-terre-cuite-dark: #B8632E;
+  --color-ardoise: #2C3E50;
+  --color-ardoise-light: #34495E;
+  --color-ciel: #87CEEB;
+  --color-blanc-casse: #F5F0EB;
+  --color-urgence: #E63946;
+
+  --font-heading: "Montserrat", "Inter", sans-serif;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+  }
+  body {
+    @apply font-body text-ardoise bg-blanc-casse;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-ardoise font-bold;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    height: 8px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+  
+  .custom-scrollbar-dark::-webkit-scrollbar {
+    height: 8px;
+  }
+  .custom-scrollbar-dark::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+  }
+  .custom-scrollbar-dark::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+  }
+  .custom-scrollbar-dark::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.4);
+  }
+}
